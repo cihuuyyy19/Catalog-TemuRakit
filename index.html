@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TemuRakit - Solusi Jam Digital IoT dan Panel LED Dot Matrix Modern. Desain futuristik, kontrol web cerdas, dan pilihan casing presisi.">
+  <title>TemuRakit | Jam Digital IoT & Panel LED Dot Matrix</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =================================================================
+       HEADER / NAVBAR
+       ================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#beranda" class="navbar-logo" aria-label="TemuRakit Home">
+        <img src="assets/images/logo putih.png" alt="Logo TemuRakit" class="navbar-logo-img">
+        <span class="navbar-brand-text">Temu<span>Rakit</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-menu">
+          <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+          <li><a href="#produk" class="nav-link">Produk</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang Kami</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <a href="#kontak" class="nav-cta">
+        <span>Hubungi Admin</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="7" y1="17" x2="17" y2="7"></line>
+          <polyline points="7 7 17 7 17 17"></polyline>
+        </svg>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay & Drawer -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Menu navigasi mobile">
+    <ul class="mobile-nav-links">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#produk">Produk</a></li>
+      <li><a href="#tentang">Tentang Kami</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <a href="https://wa.me/6285151200067" target="_blank" rel="noopener noreferrer" class="btn-card-wa">
+        <svg viewBox="0 0 24 24">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 6.46 17.5 2 12.04 2M12.05 3.67C16.57 3.67 20.28 7.37 20.28 11.92C20.28 16.46 16.57 20.17 12.05 20.17C10.55 20.17 9.09 19.76 7.82 18.98L7.52 18.8L4.41 19.62L5.24 16.59L5.05 16.27C4.21 14.95 3.77 13.43 3.77 11.91C3.77 7.37 7.48 3.67 12.05 3.67M9.22 7.35C9.07 7.35 8.83 7.41 8.62 7.64C8.41 7.87 7.81 8.43 7.81 9.58C7.81 10.73 8.65 11.83 8.77 11.99C8.89 12.14 10.4 14.47 12.72 15.47C14.65 16.3 15.04 16.14 15.46 16.1C15.88 16.06 16.82 15.54 17.02 14.98C17.22 14.42 17.22 13.94 17.16 13.84C17.1 13.74 16.95 13.68 16.73 13.57C16.51 13.46 15.44 12.93 15.24 12.86C15.04 12.79 14.9 12.75 14.75 12.98C14.61 13.2 14.19 13.68 14.06 13.84C13.94 13.99 13.81 14.01 13.59 13.9C13.37 13.79 12.67 13.56 11.83 12.81C11.18 12.23 10.74 11.51 10.61 11.29C10.49 11.07 10.6 10.95 10.71 10.84C10.81 10.74 10.93 10.58 11.05 10.45C11.16 10.31 11.2 10.21 11.28 10.06C11.35 9.91 11.31 9.78 11.26 9.67C11.2 9.56 10.76 8.48 10.57 8.04C10.39 7.6 10.21 7.66 10.07 7.65C9.94 7.65 9.79 7.64 9.64 7.64L9.22 7.35Z"/>
+        </svg>
+        <span>WhatsApp Admin</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- =================================================================
+       HERO SECTION
+       ================================================================= -->
+  <section class="section hero" id="beranda">
+    <div class="hero-ambient-glow"></div>
+    <div class="container hero-grid">
+      
+      <!-- Left Content -->
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <span class="iot-icon"></span>
+          <span>Sistem Jam Digital IoT</span>
+          <span class="subtle">| TemuRakit Smart Matrix</span>
+        </div>
+
+        <h1 class="hero-title">
+          Teknologi Digital untuk <span class="text-gradient-red">Kebutuhan Modern</span>
+        </h1>
+
+        <p class="hero-description">
+          Solusi panel LED digital berbasis IoT yang menghadirkan kemudahan kontrol, informasi, dan tampilan modern dalam satu perangkat.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#produk" class="btn-primary">
+            <span>Jelajahi Produk</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#tentang" class="btn-secondary">
+            <span>Tentang TemuRakit</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Visual -->
+      <div class="hero-visual-container reveal">
+        <div class="hero-product-frame">
+          <img src="assets/images/panel-1.png" alt="Panel LED Dot Matrix TemuRakit" class="hero-product-img">
+          
+          <div class="hero-floating-badge">
+            <div class="badge-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                <line x1="12" y1="20" x2="12.01" y2="20"></line>
+              </svg>
+            </div>
+            <div>
+              <div class="badge-text-title">IoT Controlled</div>
+              <div class="badge-text-sub">Web Interface Ready</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =================================================================
+       SECTION KATALOG PRODUK
+       ================================================================= -->
+  <section class="section" id="produk">
+    <div class="container">
+      
+      <div class="section-header reveal">
+        <div class="section-badge">
+          <span class="status-dot"></span>
+          <span>Katalog Resmi</span>
+        </div>
+        <h2 class="section-title">Temukan Produk TemuRakit</h2>
+        <p class="section-subtitle">
+          Pilihan panel LED dot matrix modern berkualitas tinggi dengan konektivitas IoT untuk kebutuhan personal, instansi, maupun bisnis.
+        </p>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid">
+
+        <!-- PRODUK 1: PANEL LED 1 PANEL -->
+        <article class="product-card reveal">
+          <div class="product-card-visual">
+            <span class="product-badge-tag">Single Panel</span>
+            <img src="assets/images/panel-1.png" alt="Panel LED 1 Panel TemuRakit" class="product-card-img">
+          </div>
+
+          <div class="product-card-body">
+            <span class="product-category-label">Jam Digital IoT</span>
+            <h3 class="product-card-title">Panel LED 1 Panel</h3>
+
+            <div class="product-card-price-wrap">
+              <span class="product-card-price">Rp485.000</span>
+            </div>
+
+            <ul class="product-features-list">
+              <li class="product-feature-item">
+                <svg class="product-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Dapat dikontrol melalui website.</span>
+              </li>
+              <li class="product-feature-item">
+                <svg class="product-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Pilihan casing aluminium atau filament.</span>
+              </li>
+            </ul>
+
+            <div class="product-card-actions">
+              <button class="btn-card-detail" data-action="view-detail" data-product-id="panel-1" aria-label="Lihat detail Panel LED 1 Panel">
+                <span>Lihat Detail</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </button>
+
+              <a href="https://wa.me/6285151200067" class="btn-card-wa" data-wa-type="panel-1" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 6.46 17.5 2 12.04 2M12.05 3.67C16.57 3.67 20.28 7.37 20.28 11.92C20.28 16.46 16.57 20.17 12.05 20.17C10.55 20.17 9.09 19.76 7.82 18.98L7.52 18.8L4.41 19.62L5.24 16.59L5.05 16.27C4.21 14.95 3.77 13.43 3.77 11.91C3.77 7.37 7.48 3.67 12.05 3.67M9.22 7.35C9.07 7.35 8.83 7.41 8.62 7.64C8.41 7.87 7.81 8.43 7.81 9.58C7.81 10.73 8.65 11.83 8.77 11.99C8.89 12.14 10.4 14.47 12.72 15.47C14.65 16.3 15.04 16.14 15.46 16.1C15.88 16.06 16.82 15.54 17.02 14.98C17.22 14.42 17.22 13.94 17.16 13.84C17.1 13.74 16.95 13.68 16.73 13.57C16.51 13.46 15.44 12.93 15.24 12.86C15.04 12.79 14.9 12.75 14.75 12.98C14.61 13.2 14.19 13.68 14.06 13.84C13.94 13.99 13.81 14.01 13.59 13.9C13.37 13.79 12.67 13.56 11.83 12.81C11.18 12.23 10.74 11.51 10.61 11.29C10.49 11.07 10.6 10.95 10.71 10.84C10.81 10.74 10.93 10.58 11.05 10.45C11.16 10.31 11.2 10.21 11.28 10.06C11.35 9.91 11.31 9.78 11.26 9.67C11.2 9.56 10.76 8.48 10.57 8.04C10.39 7.6 10.21 7.66 10.07 7.65C9.94 7.65 9.79 7.64 9.64 7.64L9.22 7.35Z"/>
+                </svg>
+                <span>Pesan Sekarang</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUK 2: PANEL LED 2 PANEL -->
+        <article class="product-card reveal">
+          <div class="product-card-visual">
+            <span class="product-badge-tag">Dual Panel</span>
+            <img src="assets/images/panel-2.png" alt="Panel LED 2 Panel TemuRakit" class="product-card-img">
+          </div>
+
+          <div class="product-card-body">
+            <span class="product-category-label">Jadwal Salat & Buzzer</span>
+            <h3 class="product-card-title">Panel LED 2 Panel</h3>
+
+            <div class="product-card-price-wrap">
+              <span class="product-card-price">Rp735.000</span>
+            </div>
+
+            <ul class="product-features-list">
+              <li class="product-feature-item">
+                <svg class="product-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Memiliki fitur jadwal salat.</span>
+              </li>
+              <li class="product-feature-item">
+                <svg class="product-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Dilengkapi buzzer sebagai pengingat suara.</span>
+              </li>
+              <li class="product-feature-item">
+                <svg class="product-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Dapat dikontrol melalui website.</span>
+              </li>
+              <li class="product-feature-item">
+                <svg class="product-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Pilihan casing aluminium atau filament.</span>
+              </li>
+            </ul>
+
+            <div class="product-card-actions">
+              <button class="btn-card-detail" data-action="view-detail" data-product-id="panel-2" aria-label="Lihat detail Panel LED 2 Panel">
+                <span>Lihat Detail</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </button>
+
+              <a href="https://wa.me/6285151200067" class="btn-card-wa" data-wa-type="panel-2" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 6.46 17.5 2 12.04 2M12.05 3.67C16.57 3.67 20.28 7.37 20.28 11.92C20.28 16.46 16.57 20.17 12.05 20.17C10.55 20.17 9.09 19.76 7.82 18.98L7.52 18.8L4.41 19.62L5.24 16.59L5.05 16.27C4.21 14.95 3.77 13.43 3.77 11.91C3.77 7.37 7.48 3.67 12.05 3.67M9.22 7.35C9.07 7.35 8.83 7.41 8.62 7.64C8.41 7.87 7.81 8.43 7.81 9.58C7.81 10.73 8.65 11.83 8.77 11.99C8.89 12.14 10.4 14.47 12.72 15.47C14.65 16.3 15.04 16.14 15.46 16.1C15.88 16.06 16.82 15.54 17.02 14.98C17.22 14.42 17.22 13.94 17.16 13.84C17.1 13.74 16.95 13.68 16.73 13.57C16.51 13.46 15.44 12.93 15.24 12.86C15.04 12.79 14.9 12.75 14.75 12.98C14.61 13.2 14.19 13.68 14.06 13.84C13.94 13.99 13.81 14.01 13.59 13.9C13.37 13.79 12.67 13.56 11.83 12.81C11.18 12.23 10.74 11.51 10.61 11.29C10.49 11.07 10.6 10.95 10.71 10.84C10.81 10.74 10.93 10.58 11.05 10.45C11.16 10.31 11.2 10.21 11.28 10.06C11.35 9.91 11.31 9.78 11.26 9.67C11.2 9.56 10.76 8.48 10.57 8.04C10.39 7.6 10.21 7.66 10.07 7.65C9.94 7.65 9.79 7.64 9.64 7.64L9.22 7.35Z"/>
+                </svg>
+                <span>Pesan Sekarang</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUK 3: PANEL LED CUSTOM -->
+        <article class="product-card reveal">
+          <div class="product-card-visual">
+            <span class="product-badge-tag">Custom Specification</span>
+            <img src="assets/images/panel-custom.png" alt="Panel LED Custom TemuRakit" class="product-card-img">
+          </div>
+
+          <div class="product-card-body">
+            <span class="product-category-label">Kustomisasi Penuh</span>
+            <h3 class="product-card-title">Panel LED Custom</h3>
+
+            <div class="product-card-price-wrap">
+              <span class="product-card-price custom">Konsultasi</span>
+            </div>
+
+            <ul class="product-features-list">
+              <li class="product-feature-item">
+                <svg class="product-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Desain dapat disesuaikan dengan kebutuhan pelanggan.</span>
+              </li>
+              <li class="product-feature-item">
+                <svg class="product-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Pilihan konfigurasi sesuai permintaan.</span>
+              </li>
+              <li class="product-feature-item">
+                <svg class="product-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Pilihan casing dapat disesuaikan.</span>
+              </li>
+            </ul>
+
+            <div class="product-card-actions">
+              <button class="btn-card-detail" data-action="view-detail" data-product-id="panel-custom" aria-label="Lihat detail Panel LED Custom">
+                <span>Lihat Detail</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </button>
+
+              <a href="https://wa.me/6285151200067" class="btn-card-wa" data-wa-type="panel-custom" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 6.46 17.5 2 12.04 2M12.05 3.67C16.57 3.67 20.28 7.37 20.28 11.92C20.28 16.46 16.57 20.17 12.05 20.17C10.55 20.17 9.09 19.76 7.82 18.98L7.52 18.8L4.41 19.62L5.24 16.59L5.05 16.27C4.21 14.95 3.77 13.43 3.77 11.91C3.77 7.37 7.48 3.67 12.05 3.67M9.22 7.35C9.07 7.35 8.83 7.41 8.62 7.64C8.41 7.87 7.81 8.43 7.81 9.58C7.81 10.73 8.65 11.83 8.77 11.99C8.89 12.14 10.4 14.47 12.72 15.47C14.65 16.3 15.04 16.14 15.46 16.1C15.88 16.06 16.82 15.54 17.02 14.98C17.22 14.42 17.22 13.94 17.16 13.84C17.1 13.74 16.95 13.68 16.73 13.57C16.51 13.46 15.44 12.93 15.24 12.86C15.04 12.79 14.9 12.75 14.75 12.98C14.61 13.2 14.19 13.68 14.06 13.84C13.94 13.99 13.81 14.01 13.59 13.9C13.37 13.79 12.67 13.56 11.83 12.81C11.18 12.23 10.74 11.51 10.61 11.29C10.49 11.07 10.6 10.95 10.71 10.84C10.81 10.74 10.93 10.58 11.05 10.45C11.16 10.31 11.2 10.21 11.28 10.06C11.35 9.91 11.31 9.78 11.26 9.67C11.2 9.56 10.76 8.48 10.57 8.04C10.39 7.6 10.21 7.66 10.07 7.65C9.94 7.65 9.79 7.64 9.64 7.64L9.22 7.35Z"/>
+                </svg>
+                <span>Pesan Sekarang</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       SECTION TENTANG TEMURAKIT
+       ================================================================= -->
+  <section class="section about" id="tentang">
+    <div class="container">
+      <div class="about-card reveal">
+        <div class="section-badge">
+          <span class="status-dot"></span>
+          <span>Tentang TemuRakit</span>
+        </div>
+
+        <p class="about-lead-text">
+          "TemuRakit menghadirkan solusi teknologi digital berbasis IoT melalui produk panel LED yang dirancang untuk kebutuhan informasi, tampilan digital, dan kemudahan kontrol."
+        </p>
+
+        <div class="about-highlights-grid">
+          <div class="about-highlight-box">
+            <div class="about-box-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h4 class="about-box-title">Kontrol Web IoT</h4>
+            <p class="about-box-desc">
+              Pengaturan perangkat dapat diakses secara langsung dan praktis melalui antarmuka web tanpa konfigurasi yang rumit.
+            </p>
+          </div>
+
+          <div class="about-highlight-box">
+            <div class="about-box-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h4 class="about-box-title">Dot Matrix Berkualitas</h4>
+            <p class="about-box-desc">
+              Pancaran LED merah kontras tinggi yang jelas, tajam, dan hemat daya untuk penyampaian informasi optimal.
+            </p>
+          </div>
+
+          <div class="about-highlight-box">
+            <div class="about-box-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <h4 class="about-box-title">Material Presisi</h4>
+            <p class="about-box-desc">
+              Tersedia pilihan casing aluminium yang kokoh serta filament berpresisi tinggi untuk tampilan yang rapi dan modern.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       SECTION KONTAK
+       ================================================================= -->
+  <section class="section" id="kontak">
+    <div class="container">
+      
+      <div class="section-header reveal">
+        <div class="section-badge">
+          <span class="status-dot"></span>
+          <span>Hubungi Kami</span>
+        </div>
+        <h2 class="section-title">Informasi & Pemesanan</h2>
+        <p class="section-subtitle">
+          Hubungi admin resmi TemuRakit untuk pemesanan, ketersediaan produk, atau diskusi proyek kustom Anda.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <!-- Contact Card -->
+        <div class="contact-card reveal">
+          <div>
+            <h3 class="contact-card-title">Saluran Komunikasi Resmi</h3>
+            <p class="contact-card-desc">
+              Layanan respons cepat melalui WhatsApp Admin dan update produk terkini melalui akun sosial media kami.
+            </p>
+
+            <div class="contact-channels">
+              <a href="https://wa.me/6285151200067" target="_blank" rel="noopener noreferrer" class="contact-channel-item" data-wa-type="general">
+                <div class="channel-icon wa">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 6.46 17.5 2 12.04 2M12.05 3.67C16.57 3.67 20.28 7.37 20.28 11.92C20.28 16.46 16.57 20.17 12.05 20.17C10.55 20.17 9.09 19.76 7.82 18.98L7.52 18.8L4.41 19.62L5.24 16.59L5.05 16.27C4.21 14.95 3.77 13.43 3.77 11.91C3.77 7.37 7.48 3.67 12.05 3.67M9.22 7.35C9.07 7.35 8.83 7.41 8.62 7.64C8.41 7.87 7.81 8.43 7.81 9.58C7.81 10.73 8.65 11.83 8.77 11.99C8.89 12.14 10.4 14.47 12.72 15.47C14.65 16.3 15.04 16.14 15.46 16.1C15.88 16.06 16.82 15.54 17.02 14.98C17.22 14.42 17.22 13.94 17.16 13.84C17.1 13.74 16.95 13.68 16.73 13.57C16.51 13.46 15.44 12.93 15.24 12.86C15.04 12.79 14.9 12.75 14.75 12.98C14.61 13.2 14.19 13.68 14.06 13.84C13.94 13.99 13.81 14.01 13.59 13.9C13.37 13.79 12.67 13.56 11.83 12.81C11.18 12.23 10.74 11.51 10.61 11.29C10.49 11.07 10.6 10.95 10.71 10.84C10.81 10.74 10.93 10.58 11.05 10.45C11.16 10.31 11.2 10.21 11.28 10.06C11.35 9.91 11.31 9.78 11.26 9.67C11.2 9.56 10.76 8.48 10.57 8.04C10.39 7.6 10.21 7.66 10.07 7.65C9.94 7.65 9.79 7.64 9.64 7.64L9.22 7.35Z"/>
+                  </svg>
+                </div>
+                <div class="channel-info">
+                  <h4>WhatsApp Admin</h4>
+                  <p>+62 851-5120-0067</p>
+                </div>
+              </a>
+
+              <a href="https://instagram.com/temurakit" target="_blank" rel="noopener noreferrer" class="contact-channel-item">
+                <div class="channel-icon ig">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </div>
+                <div class="channel-info">
+                  <h4>Instagram</h4>
+                  <p>@temurakit</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <a href="https://wa.me/6285151200067" class="btn-card-wa" data-wa-type="general" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 6.46 17.5 2 12.04 2M12.05 3.67C16.57 3.67 20.28 7.37 20.28 11.92C20.28 16.46 16.57 20.17 12.05 20.17C10.55 20.17 9.09 19.76 7.82 18.98L7.52 18.8L4.41 19.62L5.24 16.59L5.05 16.27C4.21 14.95 3.77 13.43 3.77 11.91C3.77 7.37 7.48 3.67 12.05 3.67M9.22 7.35C9.07 7.35 8.83 7.41 8.62 7.64C8.41 7.87 7.81 8.43 7.81 9.58C7.81 10.73 8.65 11.83 8.77 11.99C8.89 12.14 10.4 14.47 12.72 15.47C14.65 16.3 15.04 16.14 15.46 16.1C15.88 16.06 16.82 15.54 17.02 14.98C17.22 14.42 17.22 13.94 17.16 13.84C17.1 13.74 16.95 13.68 16.73 13.57C16.51 13.46 15.44 12.93 15.24 12.86C15.04 12.79 14.9 12.75 14.75 12.98C14.61 13.2 14.19 13.68 14.06 13.84C13.94 13.99 13.81 14.01 13.59 13.9C13.37 13.79 12.67 13.56 11.83 12.81C11.18 12.23 10.74 11.51 10.61 11.29C10.49 11.07 10.6 10.95 10.71 10.84C10.81 10.74 10.93 10.58 11.05 10.45C11.16 10.31 11.2 10.21 11.28 10.06C11.35 9.91 11.31 9.78 11.26 9.67C11.2 9.56 10.76 8.48 10.57 8.04C10.39 7.6 10.21 7.66 10.07 7.65C9.94 7.65 9.79 7.64 9.64 7.64L9.22 7.35Z"/>
+            </svg>
+            <span>Chat Langsung Admin</span>
+          </a>
+        </div>
+
+        <!-- Custom Consultation Box -->
+        <div class="custom-order-box reveal">
+          <span class="custom-order-badge">Proyek Khusus</span>
+          <h3 class="custom-order-title">Konsultasi Produk Custom</h3>
+          <p class="custom-order-desc">
+            Membutuhkan tata letak panel dengan dimensi berbeda, casing spesifik, atau konfigurasi informasi khusus untuk ruangan Anda? Diskusikan ide Anda bersama kami.
+          </p>
+
+          <a href="https://wa.me/6285151200067" class="btn-primary" data-wa-type="custom-consultation" target="_blank" rel="noopener noreferrer">
+            <span>Mulai Konsultasi Custom</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       MODAL DETAIL PRODUK
+       ================================================================= -->
+  <div class="modal-overlay" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Tutup popup detail produk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-content-grid">
+        <!-- Visual Column -->
+        <div class="modal-visual-col">
+          <img src="" alt="" id="modal-img" class="modal-product-img">
+        </div>
+
+        <!-- Info Column -->
+        <div class="modal-info-col">
+          <h3 class="modal-product-title" id="modal-title">Nama Produk</h3>
+          <div class="modal-product-price" id="modal-price">Rp0</div>
+          <p class="modal-description" id="modal-desc">Deskripsi produk.</p>
+
+          <h4 class="modal-section-heading">Keunggulan Produk</h4>
+          <ul class="modal-features-list" id="modal-features"></ul>
+
+          <h4 class="modal-section-heading">Spesifikasi Tersedia</h4>
+          <ul class="modal-features-list" id="modal-specs"></ul>
+
+          <h4 class="modal-section-heading">Pilihan Casing</h4>
+          <div class="casing-options" id="modal-casings"></div>
+
+          <a href="#" class="btn-card-wa" id="modal-wa-btn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 6.46 17.5 2 12.04 2M12.05 3.67C16.57 3.67 20.28 7.37 20.28 11.92C20.28 16.46 16.57 20.17 12.05 20.17C10.55 20.17 9.09 19.76 7.82 18.98L7.52 18.8L4.41 19.62L5.24 16.59L5.05 16.27C4.21 14.95 3.77 13.43 3.77 11.91C3.77 7.37 7.48 3.67 12.05 3.67M9.22 7.35C9.07 7.35 8.83 7.41 8.62 7.64C8.41 7.87 7.81 8.43 7.81 9.58C7.81 10.73 8.65 11.83 8.77 11.99C8.89 12.14 10.4 14.47 12.72 15.47C14.65 16.3 15.04 16.14 15.46 16.1C15.88 16.06 16.82 15.54 17.02 14.98C17.22 14.42 17.22 13.94 17.16 13.84C17.1 13.74 16.95 13.68 16.73 13.57C16.51 13.46 15.44 12.93 15.24 12.86C15.04 12.79 14.9 12.75 14.75 12.98C14.61 13.2 14.19 13.68 14.06 13.84C13.94 13.99 13.81 14.01 13.59 13.9C13.37 13.79 12.67 13.56 11.83 12.81C11.18 12.23 10.74 11.51 10.61 11.29C10.49 11.07 10.6 10.95 10.71 10.84C10.81 10.74 10.93 10.58 11.05 10.45C11.16 10.31 11.2 10.21 11.28 10.06C11.35 9.91 11.31 9.78 11.26 9.67C11.2 9.56 10.76 8.48 10.57 8.04C10.39 7.6 10.21 7.66 10.07 7.65C9.94 7.65 9.79 7.64 9.64 7.64L9.22 7.35Z"/>
+            </svg>
+            <span>Pesan Sekarang via WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       BACK TO TOP BUTTON
+       ================================================================= -->
+  <button class="back-to-top" id="back-to-top" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- =================================================================
+       FOOTER
+       ================================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/images/logo-temurakit.png" alt="TemuRakit Logo" class="footer-logo-img">
+          <span class="footer-brand-title">Temu<span>Rakit</span></span>
+        </div>
+
+        <ul class="footer-nav">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#tentang">Tentang Kami</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 TemuRakit. Hak Cipta Dilindungi.</p>
+        <p>IoT Digital Matrix & Display Technology</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
