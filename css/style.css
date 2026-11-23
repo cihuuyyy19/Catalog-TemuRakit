@@ -197,15 +197,17 @@ button {
 }
 
 .navbar-logo {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 12px;
+  text-decoration: none;
 }
 
 .navbar-logo-img {
   height: 38px;
   width: auto;
   object-fit: contain;
+  display: block;
   filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
   transition: transform var(--transition-fast);
 }
@@ -215,12 +217,13 @@ button {
 }
 
 .navbar-brand-text {
-  font-size: 1.25rem;
+  font-size: 1.3rem;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: #ffffff;
-  display: flex;
+  display: inline-flex;
   align-items: center;
+  line-height: 1;
 }
 
 .navbar-brand-text span {
@@ -634,12 +637,12 @@ button {
 /* Card Visual Header */
 .product-card-visual {
   position: relative;
-  background: #020203;
-  padding: 24px 20px;
+  background: radial-gradient(circle at center, #0e0e16 0%, #030306 100%);
+  padding: 30px 24px;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 230px;
+  min-height: 220px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
   overflow: hidden;
 }
@@ -648,21 +651,25 @@ button {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at center, rgba(255, 30, 66, 0.16) 0%, transparent 65%);
+  background: radial-gradient(circle at center, rgba(255, 30, 66, 0.18) 0%, transparent 68%);
   pointer-events: none;
 }
 
 .product-card-img {
-  max-width: 100%;
-  max-height: 180px;
+  max-width: 82%;
+  max-height: 130px;
+  width: auto;
+  height: auto;
   object-fit: contain;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.7);
   transition: transform var(--transition-normal), filter var(--transition-normal);
-  filter: drop-shadow(0 0 10px rgba(255, 30, 66, 0.3));
+  filter: drop-shadow(0 0 10px rgba(255, 30, 66, 0.35));
 }
 
 .product-card:hover .product-card-img {
   transform: scale(1.04);
-  filter: drop-shadow(0 0 18px rgba(255, 30, 66, 0.6));
+  filter: drop-shadow(0 0 18px rgba(255, 30, 66, 0.65));
 }
 
 .product-badge-tag {
