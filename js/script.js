@@ -17,17 +17,23 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'Single Matrix',
       image: 'assets/images/panel-1.png',
       description: 'Panel LED dot matrix tunggal dengan pencahayaan merah presisi tinggi. Solusi ideal untuk jam digital IoT modern dan tampilan informasi yang ringkas serta elegan.',
+      panelModes: [
+        'Jam + teks berjalan',
+        'Hanya jam',
+        'Hanya teks berjalan',
+        'Bergantian (flip: jam lalu teks)'
+      ],
       advantages: [
         'Dapat dikontrol melalui website',
-        'Pilihan casing aluminium atau filament'
+        'Pilihan casing alumunium, filament, atau kayu'
       ],
       specs: [
         'Konektivitas: Kontrol melalui Website (IoT)',
-        'Opsi Material Casing: Aluminium & Filament',
+        'Opsi Material Casing: Alumunium, Filament, & Kayu',
         'Tampilan: Red Dot Matrix Display',
-        'Fungsi: Jam Digital & Informasi Teks'
+        'Fungsi: Jam Digital, Teks Berjalan, & Mode Flip'
       ],
-      casingOptions: ['Aluminium', 'Filament'],
+      casingOptions: ['Alumunium', 'Filament', 'Kayu'],
       waMessage: 'Halo Admin TemuRakit, saya tertarik untuk memesan Panel LED 1 Panel dengan harga Rp485.000. Bisa minta informasi lebih lanjut?'
     },
     'panel-2': {
@@ -37,20 +43,27 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'Jadwal Salat & Buzzer',
       image: 'assets/images/panel-2.png',
       description: 'Konfigurasi dua panel LED vertikal yang menghadirkan tampilan ganda informatif. Dilengkapi fitur jadwal salat otomatis dan buzzer pengingat waktu.',
+      panelModes: [
+        'Jam + teks berjalan',
+        'Hanya jam',
+        'Hanya teks berjalan',
+        'Bergantian (flip: jam lalu teks)',
+        'Mode mushola (jam + jadwal sholat)'
+      ],
       advantages: [
-        'Memiliki fitur jadwal salat',
+        'Memiliki fitur jadwal salat & mode mushola',
         'Dilengkapi buzzer sebagai pengingat suara',
         'Dapat dikontrol melalui website',
-        'Pilihan casing aluminium atau filament'
+        'Pilihan casing alumunium, filament, atau kayu'
       ],
       specs: [
         'Konfigurasi: 2 Panel LED Vertikal',
-        'Fitur Utama: Jadwal Salat Otomatis',
+        'Fitur Utama: Jadwal Salat Otomatis & Mode Mushola',
         'Audio: Buzzer pengingat suara (Alarm/Pengingat)',
         'Konektivitas: Kontrol melalui Website (IoT)',
-        'Opsi Material Casing: Aluminium & Filament'
+        'Opsi Material Casing: Alumunium, Filament, & Kayu'
       ],
-      casingOptions: ['Aluminium', 'Filament'],
+      casingOptions: ['Alumunium', 'Filament', 'Kayu'],
       waMessage: 'Halo Admin TemuRakit, saya tertarik untuk memesan Panel LED 2 Panel dengan harga Rp735.000. Bisa minta informasi lebih lanjut?'
     },
     'panel-custom': {
@@ -60,6 +73,10 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'Custom Order',
       image: 'assets/images/panel-custom.png',
       description: 'Layanan kustomisasi penuh untuk kebutuhan khusus instansi, masjid, kantor, maupun dekorasi personal dengan dimensi dan fungsionalitas yang disesuaikan.',
+      panelModes: [
+        'Mode tampilan dapat disesuaikan (Jam, Teks Berjalan, Mode Mushola, dll.)',
+        'Konfigurasi layout matriks & animasi sesuai kebutuhan'
+      ],
       advantages: [
         'Desain dapat disesuaikan dengan kebutuhan pelanggan',
         'Pilihan konfigurasi sesuai permintaan',
@@ -69,9 +86,9 @@ document.addEventListener('DOMContentLoaded', () => {
         'Desain: Kustomisasi sesuai permintaan',
         'Konfigurasi Matriks: Menyesuaikan kebutuhan proyek',
         'Konektivitas: Web IoT / Custom protocol',
-        'Material Casing: Aluminium / Filament / Kustom'
+        'Material Casing: Alumunium / Filament / Kayu / Kustom'
       ],
-      casingOptions: ['Custom Request', 'Aluminium', 'Filament'],
+      casingOptions: ['Custom Request', 'Alumunium', 'Filament', 'Kayu'],
       waMessage: 'Halo Admin TemuRakit, saya tertarik untuk memesan Panel LED Custom. Saya ingin berkonsultasi mengenai desain dan spesifikasi yang bisa disesuaikan.'
     }
   };
@@ -164,6 +181,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalTitle = document.getElementById('modal-title');
   const modalPrice = document.getElementById('modal-price');
   const modalDesc = document.getElementById('modal-desc');
+  const modalPanelModesWrap = document.getElementById('modal-panel-modes-wrap');
+  const modalPanelModes = document.getElementById('modal-panel-modes');
   const modalFeatures = document.getElementById('modal-features');
   const modalSpecs = document.getElementById('modal-specs');
   const modalCasings = document.getElementById('modal-casings');
@@ -180,6 +199,25 @@ document.addEventListener('DOMContentLoaded', () => {
     modalPrice.textContent = product.price;
     modalDesc.textContent = product.description;
 
+    // Panel Modes list
+    if (modalPanelModes && modalPanelModesWrap) {
+      if (product.panelModes && product.panelModes.length > 0) {
+        modalPanelModesWrap.style.display = 'block';
+        modalPanelModes.innerHTML = product.panelModes.map(mode => `
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+            <span>${mode}</span>
+          </li>
+        `).join('');
+      } else {
+        modalPanelModesWrap.style.display = 'none';
+      }
+    }
+
     // Features list
     modalFeatures.innerHTML = product.advantages.map(adv => `
       <li>
@@ -194,7 +232,15 @@ document.addEventListener('DOMContentLoaded', () => {
     modalSpecs.innerHTML = product.specs.map(spec => `
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+          <line x1="4" y1="21" x2="4" y2="14"></line>
+          <line x1="4" y1="10" x2="4" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12" y2="3"></line>
+          <line x1="20" y1="21" x2="20" y2="16"></line>
+          <line x1="20" y1="12" x2="20" y2="3"></line>
+          <line x1="1" y1="14" x2="7" y2="14"></line>
+          <line x1="9" y1="8" x2="15" y2="8"></line>
+          <line x1="17" y1="16" x2="23" y2="16"></line>
         </svg>
         <span>${spec}</span>
       </li>
@@ -202,7 +248,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Casing pills
     modalCasings.innerHTML = product.casingOptions.map(casing => `
-      <span class="casing-pill highlight">${casing}</span>
+      <span class="casing-pill highlight">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+        ${casing}
+      </span>
     `).join('');
 
     // WhatsApp Order Button
